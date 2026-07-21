@@ -1,0 +1,74 @@
+[
+  {
+    "id": "principle-01",
+    "question": "中医诊断的基本原理包括哪些？",
+    "expected_physical_pages": [41],
+    "expected_terms": ["司外揣内", "见微知著"]
+  },
+  {
+    "id": "principle-02",
+    "question": "什么是因发知受？它与审症求因有什么关系？",
+    "expected_physical_pages": [41],
+    "expected_terms": ["因发知受", "审症求因"]
+  },
+  {
+    "id": "abdominal-01",
+    "question": "腹部膨隆和腹部凹陷各有什么诊断意义？",
+    "expected_physical_pages": [81],
+    "expected_terms": ["腹部膨隆", "腹部凹陷"]
+  },
+  {
+    "id": "abdominal-02",
+    "question": "鼓胀的望诊表现和常见病机是什么？",
+    "expected_physical_pages": [81],
+    "expected_terms": ["鼓胀", "气滞血瘀水停"]
+  },
+  {
+    "id": "finger-01",
+    "question": "小儿食指络脉的正常特点是什么？",
+    "expected_physical_pages": [121],
+    "expected_terms": ["风关之内", "粗细适中"]
+  },
+  {
+    "id": "finger-02",
+    "question": "如何理解小儿指纹的浮沉分表里和红紫辨寒热？",
+    "expected_physical_pages": [121],
+    "expected_terms": ["浮沉分表里", "红紫辨寒热"]
+  },
+  {
+    "id": "pulse-01",
+    "question": "什么是遍诊法或三部九候诊法？",
+    "expected_physical_pages": [181],
+    "expected_terms": ["遍诊法", "三部九候"]
+  },
+  {
+    "id": "pulse-02",
+    "question": "遍诊法的上中下三部各指什么？",
+    "expected_physical_pages": [181],
+    "expected_terms": ["上、中、下三部", "头部"]
+  },
+  {
+    "id": "eight-principles-01",
+    "question": "什么是真虚假实证？辨别时应注意哪些要点？",
+    "expected_physical_pages": [241],
+    "expected_terms": ["真虚假实证", "至虚有盛候"]
+  },
+  {
+    "id": "eight-principles-02",
+    "question": "大实有羸状与至虚有盛候应如何鉴别？",
+    "expected_physical_pages": [241],
+    "expected_terms": ["大实有羸状", "至虚有盛候"]
+  },
+  {
+    "id": "eight-principles-03",
+    "question": "在虚实真假辨证中，脉象和舌象应重点观察什么？",
+    "expected_physical_pages": [241],
+    "expected_terms": ["重按无力", "舌质娇嫩"]
+  },
+  {
+    "id": "overview-01",
+    "question": "中医诊断学的主要内容包括哪些方面？",
+    "expected_physical_pages": [6, 8],
+    "expected_terms": ["诊法", "诊病", "辨证"]
+  }
+]

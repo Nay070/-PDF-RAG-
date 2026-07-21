@@ -1,0 +1,207 @@
+{
+  "profile": "baseline",
+  "dataset": "tcm_diagnosis_eval.json",
+  "timestamp": "2026-07-21T13:06:26",
+  "questions": 12,
+  "metrics": {
+    "MRR@5": 0.8611,
+    "Recall@1": 0.75,
+    "Recall@3": 1.0,
+    "Recall@5": 1.0,
+    "mean_latency_ms": 463.6
+  },
+  "details": [
+    {
+      "id": "principle-01",
+      "question": "中医诊断的基本原理包括哪些？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 448,
+      "retrieved_pages": [
+        39,
+        42,
+        8,
+        40,
+        353
+      ]
+    },
+    {
+      "id": "principle-02",
+      "question": "什么是因发知受？它与审症求因有什么关系？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 474,
+      "retrieved_pages": [
+        41,
+        39,
+        8,
+        42,
+        40
+      ]
+    },
+    {
+      "id": "abdominal-01",
+      "question": "腹部膨隆和腹部凹陷各有什么诊断意义？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 447,
+      "retrieved_pages": [
+        81,
+        225,
+        226,
+        82,
+        220
+      ]
+    },
+    {
+      "id": "abdominal-02",
+      "question": "鼓胀的望诊表现和常见病机是什么？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 461,
+      "retrieved_pages": [
+        81,
+        83,
+        73,
+        64,
+        48
+      ]
+    },
+    {
+      "id": "finger-01",
+      "question": "小儿食指络脉的正常特点是什么？",
+      "reciprocal_rank": 0.5,
+      "hit_at_1": 0.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 504,
+      "retrieved_pages": [
+        120,
+        121,
+        122,
+        215,
+        12
+      ]
+    },
+    {
+      "id": "finger-02",
+      "question": "如何理解小儿指纹的浮沉分表里和红紫辨寒热？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 448,
+      "retrieved_pages": [
+        121,
+        122,
+        120,
+        215,
+        214
+      ]
+    },
+    {
+      "id": "pulse-01",
+      "question": "什么是遍诊法或三部九候诊法？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 469,
+      "retrieved_pages": [
+        181,
+        184,
+        183,
+        182,
+        186
+      ]
+    },
+    {
+      "id": "pulse-02",
+      "question": "遍诊法的上中下三部各指什么？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 440,
+      "retrieved_pages": [
+        181,
+        183,
+        184,
+        182,
+        186
+      ]
+    },
+    {
+      "id": "eight-principles-01",
+      "question": "什么是真虚假实证？辨别时应注意哪些要点？",
+      "reciprocal_rank": 0.5,
+      "hit_at_1": 0.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 454,
+      "retrieved_pages": [
+        240,
+        241,
+        238,
+        239,
+        238
+      ]
+    },
+    {
+      "id": "eight-principles-02",
+      "question": "大实有羸状与至虚有盛候应如何鉴别？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 481,
+      "retrieved_pages": [
+        241,
+        240,
+        239,
+        238,
+        246
+      ]
+    },
+    {
+      "id": "eight-principles-03",
+      "question": "在虚实真假辨证中，脉象和舌象应重点观察什么？",
+      "reciprocal_rank": 0.3333333333333333,
+      "hit_at_1": 0.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 471,
+      "retrieved_pages": [
+        240,
+        238,
+        241,
+        218,
+        239
+      ]
+    },
+    {
+      "id": "overview-01",
+      "question": "中医诊断学的主要内容包括哪些方面？",
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "latency_ms": 466,
+      "retrieved_pages": [
+        8,
+        36,
+        31,
+        42,
+        9
+      ]
+    }
+  ]
+}
